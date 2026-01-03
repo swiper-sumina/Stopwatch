@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: rgb(255, 255, 255);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size:x-large;
+}
+.container h1{
+    background-color: rgb(239, 213, 239);
+    padding: 20px;
+    border-radius: 50px;
+}
+
+#time{
+    font-size:xxx-large;
+    padding: 20px;
+    border-radius: 50px;
+    margin :15px;
+    background-color: rgb(239, 213, 239);
+}
+
+.buttons{
+    display: flex;
+}
+
+.buttons #start,#stop,#reset{
+    font-size:larger;
+    padding: 10px;
+    border-radius: 50px;
+    margin: 15px;
+    background-color:rgb(239, 213, 239);
+}
+
+.buttons :hover
+{
+    cursor: pointer;
+}
